@@ -69,7 +69,7 @@ export function Footer() {
             <h3 className="text-lg font-semibold">Other Links</h3>
             <div className="grid grid-cols-1 gap-2">
               <a 
-                href="https://www.zerocloud.id" 
+                href="https://zerocloud.id" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="group flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
@@ -110,8 +110,8 @@ export function Footer() {
             transition={{ duration: 0.4 }}
             className="flex items-center gap-4"
           >
-            <a href="https://docs.zerocloud.id/policies/privacy" className="text-sm text-muted-foreground hover:text-primary transition-colors">Privacy Policy</a>
-            <a href="https://docs.zerocloud.id/policies/tos" className="text-sm text-muted-foreground hover:text-primary transition-colors">Terms of Service</a>
+            <a href="https://zerocloud.id/legal" className="text-sm text-muted-foreground hover:text-primary transition-colors">Privacy Policy</a>
+            <a href="https://zerocloud.id/legal" className="text-sm text-muted-foreground hover:text-primary transition-colors">Terms of Service</a>
           </MotionDiv>
         </div>
       </div>
